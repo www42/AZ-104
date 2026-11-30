@@ -8,12 +8,12 @@
 # AZ-104 Microsoft Azure Administrator
 
 <!-- 
-# Seminar 16. - 19.06.2026
+-->
+# Seminar 30.11. - 03.12.2026
 
 [Get the presentation](pdf/)
 
 <br>
--->
 
 
 
